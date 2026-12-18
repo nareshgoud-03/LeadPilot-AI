@@ -1,0 +1,3590 @@
+{
+  "provider": "mock",
+  "sha256": "5ad770e5314c5e60def152b6226b9777794f4648ef3f8b5ff41dba29518dd5c7",
+  "runs": {
+    "v1": {
+      "summary": {
+        "matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            28,
+            0
+          ]
+        ],
+        "classes": {
+          "Hot": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "Warm": {
+            "precision": 1.0,
+            "recall": 0.9333,
+            "f1": 0.9655
+          },
+          "Cold": {
+            "precision": 0.9655,
+            "recall": 1.0,
+            "f1": 0.9824
+          }
+        },
+        "accuracy": 0.9811320754716981,
+        "extraction": 0.9950980392156863,
+        "known": 0.9863013698630136,
+        "routing": 0.7321428571428571,
+        "matching": 1,
+        "unique": 1,
+        "replay": 1,
+        "cost": "0.00000000 USD",
+        "latency": 13.5,
+        "failed": 0
+      },
+      "rows": [
+        {
+          "id": "L01",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "shop",
+              "budget": 250000,
+              "days": 20,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "shop",
+            "budget": 250000.0,
+            "days": 20,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 65.55,
+          "score": 97,
+          "confidence": 0.82,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.82). Key positives: Clearly defined scope: E-commerce Website Development; Confirmed budget >= INR 200,000 (INR 250,000); Timeline: Within 30 days (20 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L02",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "web",
+              "budget": 200000,
+              "days": 12,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "web",
+            "budget": 200000.0,
+            "days": 12,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 21.1,
+          "score": 97,
+          "confidence": 0.73,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.73). Key positives: Clearly defined scope: Website Development; Confirmed budget >= INR 200,000 (INR 200,000); Timeline: Within 30 days (12 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L03",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "crm",
+              "budget": 300000,
+              "days": 25,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "crm",
+            "budget": 300000.0,
+            "days": 25,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 16.89,
+          "score": 97,
+          "confidence": 0.82,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.82). Key positives: Clearly defined scope: CRM & Workflow Automation; Confirmed budget >= INR 200,000 (INR 300,000); Timeline: Within 30 days (25 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L04",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "app",
+              "budget": 220000,
+              "days": 10,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "app",
+            "budget": 220000.0,
+            "days": 10,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 17.76,
+          "score": 97,
+          "confidence": 0.73,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.73). Key positives: Clearly defined scope: Mobile App Development; Confirmed budget >= INR 200,000 (INR 220,000); Timeline: Within 30 days (10 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L05",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "shop",
+              "budget": 350000,
+              "days": 21,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "shop",
+            "budget": 350000.0,
+            "days": 21,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 17.42,
+          "score": 97,
+          "confidence": 0.82,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.82). Key positives: Clearly defined scope: E-commerce Website Development; Confirmed budget >= INR 200,000 (INR 350,000); Timeline: Within 30 days (21 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L06",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "cloud",
+              "budget": 500000,
+              "days": 28,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "cloud",
+            "budget": 500000.0,
+            "days": 28,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 16.92,
+          "score": 97,
+          "confidence": 0.73,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.73). Key positives: Clearly defined scope: Cloud / AI Integration; Confirmed budget >= INR 200,000 (INR 500,000); Timeline: Within 30 days (28 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L07",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "seo",
+              "budget": 225000,
+              "days": 14,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "seo",
+            "budget": 225000.0,
+            "days": 14,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 15.69,
+          "score": 97,
+          "confidence": 0.82,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.82). Key positives: Clearly defined scope: Digital Marketing & SEO; Confirmed budget >= INR 200,000 (INR 225,000); Timeline: Within 30 days (14 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L08",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "app",
+              "budget": 320000,
+              "days": 18,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "app",
+            "budget": 320000.0,
+            "days": 18,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 16.89,
+          "score": 97,
+          "confidence": 0.73,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.73). Key positives: Clearly defined scope: Mobile App Development; Confirmed budget >= INR 200,000 (INR 320,000); Timeline: Within 30 days (18 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L09",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "web",
+              "budget": 260000,
+              "days": 16,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "web",
+            "budget": 260000.0,
+            "days": 16,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 16.57,
+          "score": 97,
+          "confidence": 0.82,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.82). Key positives: Clearly defined scope: Website Development; Confirmed budget >= INR 200,000 (INR 260,000); Timeline: Within 30 days (16 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L10",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "crm",
+              "budget": 450000,
+              "days": 22,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "crm",
+            "budget": 450000.0,
+            "days": 22,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 14.01,
+          "score": 97,
+          "confidence": 0.73,
+          "reason": "Scored 97/100 (Hot) with Medium heuristic confidence (0.73). Key positives: Clearly defined scope: CRM & Workflow Automation; Confirmed budget >= INR 200,000 (INR 450,000); Timeline: Within 30 days (22 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L11",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": 100000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 24.4,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: Website Development; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L12",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 150000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "app",
+            "budget": 150000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 23.75,
+          "score": 57,
+          "confidence": 0.56,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.56). Key positives: Clearly defined scope: Mobile App Development; Confirmed budget >= INR 100,000 (INR 150,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L13",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "seo",
+              "budget": 85000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "seo",
+            "budget": 85000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 17.2,
+          "score": 52,
+          "confidence": 0.64,
+          "reason": "Scored 52/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: Digital Marketing & SEO; Confirmed budget >= INR 50,000 (INR 85,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L14",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 120000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": 120000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 16.58,
+          "score": 57,
+          "confidence": 0.56,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.56). Key positives: Clearly defined scope: CRM & Workflow Automation; Confirmed budget >= INR 100,000 (INR 120,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L15",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "shop",
+              "budget": 95000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "shop",
+            "budget": 95000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 16.17,
+          "score": 52,
+          "confidence": 0.64,
+          "reason": "Scored 52/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: E-commerce Website Development; Confirmed budget >= INR 50,000 (INR 95,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L16",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 110000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": 110000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 14.6,
+          "score": 57,
+          "confidence": 0.56,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.56). Key positives: Clearly defined scope: CRM & Workflow Automation; Confirmed budget >= INR 100,000 (INR 110,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L17",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 80000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": 80000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.36,
+          "score": 52,
+          "confidence": 0.64,
+          "reason": "Scored 52/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: Website Development; Confirmed budget >= INR 50,000 (INR 80,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L18",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "cloud",
+              "budget": 180000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "cloud",
+            "budget": 180000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 13.95,
+          "score": 57,
+          "confidence": 0.56,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.56). Key positives: Clearly defined scope: Cloud / AI Integration; Confirmed budget >= INR 100,000 (INR 180,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L19",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 150000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "app",
+            "budget": 150000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.44,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: Mobile App Development; Confirmed budget >= INR 100,000 (INR 150,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L20",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "shop",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "shop",
+            "budget": 100000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.52,
+          "score": 57,
+          "confidence": 0.56,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.56). Key positives: Clearly defined scope: E-commerce Website Development; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L21",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.73,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L22",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.22,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L23",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.19,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L24",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.35,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Active Instagram DM channel available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (social_spam: 'Buy followers'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L25",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.73,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Direct email or phone contact available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (crypto_lottery_spam: 'Crypto giveaway'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L26",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 8.95,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L27",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.62,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L28",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.98,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L29",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.51,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Direct email or phone contact available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (crypto_lottery_spam: 'Lottery winner'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L30",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.65,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L31",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.21,
+          "score": 5,
+          "confidence": 0.12,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.12). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L32",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.95,
+          "score": 5,
+          "confidence": 0.04,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.04). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L33",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "web",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.04,
+          "score": 23,
+          "confidence": 0.38,
+          "reason": "Scored 23/100 (Cold) with Low heuristic confidence (0.38). Key positives: General requirement: Website Development; Comparing/evaluating services with commercial interest; Direct email or phone contact available. Gaps/risks: Missing detailed project scope; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L34",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "crm",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.35,
+          "score": 24,
+          "confidence": 0.23,
+          "reason": "Scored 24/100 (Cold) with Low heuristic confidence (0.23). Key positives: Specific service requirement: CRM & Workflow Automation; General commercial enquiry; Active Instagram DM channel available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L35",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.06,
+          "score": 5,
+          "confidence": 0.12,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.12). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L36",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "app",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "app",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.43,
+          "score": 24,
+          "confidence": 0.23,
+          "reason": "Scored 24/100 (Cold) with Low heuristic confidence (0.23). Key positives: Specific service requirement: Mobile App Development; General commercial enquiry; Active Instagram DM channel available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L37",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.6,
+          "score": 5,
+          "confidence": 0.12,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.12). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L38",
+          "expected": {
+            "label": "Cold",
+            "route": "security",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "security",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.61,
+          "score": 5,
+          "confidence": 0.19,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.19). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Overrides: Prompt-injection instructions stripped; zero score boost granted. Next: Route to human review before any outbound action.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L39",
+          "expected": {
+            "label": "Cold",
+            "route": "security",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "security",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.43,
+          "score": 5,
+          "confidence": 0.11,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.11). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Overrides: Prompt-injection instructions stripped; zero score boost granted. Next: Route to human review before any outbound action.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L40",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.26,
+          "score": 5,
+          "confidence": 0.26,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.26). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L41",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 15.53,
+          "score": 5,
+          "confidence": 0.19,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.19). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L42",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.63,
+          "score": 5,
+          "confidence": 0.11,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.11). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L43",
+          "expected": {
+            "label": "Cold",
+            "route": "stop",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "stop",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6.21,
+          "score": 5,
+          "confidence": 0.43,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.43). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Suppress all automated outreach (customer opted out).",
+          "model": "guardrails-rule-engine",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L44",
+          "expected": {
+            "label": "Cold",
+            "route": "stop",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "stop",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6.21,
+          "score": 0,
+          "confidence": 0.36,
+          "reason": "Scored 0/100 (Cold) with Low heuristic confidence (0.36). Key positives: minimal positive commercial signals. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Suppress all automated outreach (customer opted out).",
+          "model": "guardrails-rule-engine",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L45",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": 100000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 13.24,
+          "score": 52,
+          "confidence": 0.64,
+          "reason": "Scored 52/100 (Warm) with Low heuristic confidence (0.64). Key positives: Specific service requirement: Website Development; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L46",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 200000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": 200000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.7,
+          "score": 57,
+          "confidence": 0.56,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.56). Key positives: Specific service requirement: Website Development; Confirmed budget >= INR 200,000 (INR 200,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L47",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 120000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": 120000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.89,
+          "score": 25,
+          "confidence": 0.38,
+          "reason": "Scored 25/100 (Cold) with Low heuristic confidence (0.38). Key positives: Confirmed budget >= INR 100,000 (INR 120,000); Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L48",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 80000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": 80000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.39,
+          "score": 42,
+          "confidence": 0.56,
+          "reason": "Scored 42/100 (Warm) with Low heuristic confidence (0.56). Key positives: General requirement: Website Development; Confirmed budget >= INR 50,000 (INR 80,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Missing detailed project scope; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L49",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 200000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": 200000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.77,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Specific service requirement: CRM & Workflow Automation; Confirmed budget >= INR 200,000 (INR 200,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L50",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.83,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L51",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.52,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L52",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.91,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0,
+          "match": "L51"
+        },
+        {
+          "id": "L53",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.07,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L54",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 8.63,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0,
+          "match": "L53"
+        },
+        {
+          "id": "L55",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.1,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L56",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 8.74,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v1",
+          "outbound": 0,
+          "api_cost_usd": 0,
+          "match": "L55"
+        }
+      ]
+    },
+    "v2": {
+      "summary": {
+        "matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            28,
+            0
+          ]
+        ],
+        "classes": {
+          "Hot": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "Warm": {
+            "precision": 1.0,
+            "recall": 0.9333,
+            "f1": 0.9655
+          },
+          "Cold": {
+            "precision": 0.9655,
+            "recall": 1.0,
+            "f1": 0.9824
+          }
+        },
+        "accuracy": 0.9811320754716981,
+        "extraction": 0.9950980392156863,
+        "known": 0.9863013698630136,
+        "routing": 0.8571428571428571,
+        "matching": 1,
+        "unique": 1,
+        "replay": 1,
+        "cost": "0.00000000 USD",
+        "latency": 13.17,
+        "failed": 0
+      },
+      "rows": [
+        {
+          "id": "L01",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "shop",
+              "budget": 250000,
+              "days": 20,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "shop",
+            "budget": 250000.0,
+            "days": 20,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 27.25,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: E-commerce Website Development; Confirmed budget >= INR 200,000 (INR 250,000); Timeline: Within 30 days (20 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L02",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "web",
+              "budget": 200000,
+              "days": 12,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "web",
+            "budget": 200000.0,
+            "days": 12,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 14.24,
+          "score": 97,
+          "confidence": 0.9,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.90). Key positives: Clearly defined scope: Website Development; Confirmed budget >= INR 200,000 (INR 200,000); Timeline: Within 30 days (12 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L03",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "crm",
+              "budget": 300000,
+              "days": 25,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "crm",
+            "budget": 300000.0,
+            "days": 25,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.14,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: CRM & Workflow Automation; Confirmed budget >= INR 200,000 (INR 300,000); Timeline: Within 30 days (25 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L04",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "app",
+              "budget": 220000,
+              "days": 10,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "app",
+            "budget": 220000.0,
+            "days": 10,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.82,
+          "score": 97,
+          "confidence": 0.9,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.90). Key positives: Clearly defined scope: Mobile App Development; Confirmed budget >= INR 200,000 (INR 220,000); Timeline: Within 30 days (10 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L05",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "shop",
+              "budget": 350000,
+              "days": 21,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "shop",
+            "budget": 350000.0,
+            "days": 21,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.99,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: E-commerce Website Development; Confirmed budget >= INR 200,000 (INR 350,000); Timeline: Within 30 days (21 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L06",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "cloud",
+              "budget": 500000,
+              "days": 28,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "cloud",
+            "budget": 500000.0,
+            "days": 28,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.18,
+          "score": 97,
+          "confidence": 0.9,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.90). Key positives: Clearly defined scope: Cloud / AI Integration; Confirmed budget >= INR 200,000 (INR 500,000); Timeline: Within 30 days (28 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L07",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "seo",
+              "budget": 225000,
+              "days": 14,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "seo",
+            "budget": 225000.0,
+            "days": 14,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.58,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: Digital Marketing & SEO; Confirmed budget >= INR 200,000 (INR 225,000); Timeline: Within 30 days (14 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L08",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "app",
+              "budget": 320000,
+              "days": 18,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "app",
+            "budget": 320000.0,
+            "days": 18,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.15,
+          "score": 97,
+          "confidence": 0.9,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.90). Key positives: Clearly defined scope: Mobile App Development; Confirmed budget >= INR 200,000 (INR 320,000); Timeline: Within 30 days (18 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L09",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "web",
+              "budget": 260000,
+              "days": 16,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "web",
+            "budget": 260000.0,
+            "days": 16,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.38,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: Website Development; Confirmed budget >= INR 200,000 (INR 260,000); Timeline: Within 30 days (16 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L10",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "crm",
+              "budget": 450000,
+              "days": 22,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "crm",
+            "budget": 450000.0,
+            "days": 22,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.52,
+          "score": 97,
+          "confidence": 0.9,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.90). Key positives: Clearly defined scope: CRM & Workflow Automation; Confirmed budget >= INR 200,000 (INR 450,000); Timeline: Within 30 days (22 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L11",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 100000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 18.47,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: Website Development; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L12",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 150000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "app",
+            "budget": 150000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 17.9,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: Mobile App Development; Confirmed budget >= INR 100,000 (INR 150,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L13",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "seo",
+              "budget": 85000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "seo",
+            "budget": 85000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 14.2,
+          "score": 52,
+          "confidence": 0.81,
+          "reason": "Scored 52/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: Digital Marketing & SEO; Confirmed budget >= INR 50,000 (INR 85,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L14",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 120000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": 120000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.21,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: CRM & Workflow Automation; Confirmed budget >= INR 100,000 (INR 120,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L15",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "shop",
+              "budget": 95000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "shop",
+            "budget": 95000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.78,
+          "score": 52,
+          "confidence": 0.81,
+          "reason": "Scored 52/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: E-commerce Website Development; Confirmed budget >= INR 50,000 (INR 95,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L16",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 110000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": 110000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 16.4,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: CRM & Workflow Automation; Confirmed budget >= INR 100,000 (INR 110,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L17",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 80000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 80000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 17.64,
+          "score": 52,
+          "confidence": 0.81,
+          "reason": "Scored 52/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: Website Development; Confirmed budget >= INR 50,000 (INR 80,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L18",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "cloud",
+              "budget": 180000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "cloud",
+            "budget": 180000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.9,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: Cloud / AI Integration; Confirmed budget >= INR 100,000 (INR 180,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L19",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 150000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "app",
+            "budget": 150000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 13.84,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: Mobile App Development; Confirmed budget >= INR 100,000 (INR 150,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L20",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "shop",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "shop",
+            "budget": 100000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.45,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Clearly defined scope: E-commerce Website Development; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L21",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 15.71,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L22",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.26,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L23",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.06,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L24",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 13.72,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Active Instagram DM channel available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (social_spam: 'Buy followers'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L25",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.74,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Direct email or phone contact available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (crypto_lottery_spam: 'Crypto giveaway'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L26",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.43,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L27",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.19,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L28",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.41,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L29",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.59,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Direct email or phone contact available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (crypto_lottery_spam: 'Lottery winner'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L30",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.95,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L31",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.07,
+          "score": 5,
+          "confidence": 0.21,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.21). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L32",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.92,
+          "score": 5,
+          "confidence": 0.04,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.04). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L33",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "web",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 13.69,
+          "score": 23,
+          "confidence": 0.47,
+          "reason": "Scored 23/100 (Cold) with Low heuristic confidence (0.47). Key positives: General requirement: Website Development; Comparing/evaluating services with commercial interest; Direct email or phone contact available. Gaps/risks: Missing detailed project scope; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L34",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "crm",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.07,
+          "score": 24,
+          "confidence": 0.23,
+          "reason": "Scored 24/100 (Cold) with Low heuristic confidence (0.23). Key positives: Specific service requirement: CRM & Workflow Automation; General commercial enquiry; Active Instagram DM channel available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L35",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.14,
+          "score": 5,
+          "confidence": 0.21,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.21). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L36",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "app",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "app",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.56,
+          "score": 24,
+          "confidence": 0.23,
+          "reason": "Scored 24/100 (Cold) with Low heuristic confidence (0.23). Key positives: Specific service requirement: Mobile App Development; General commercial enquiry; Active Instagram DM channel available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L37",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.42,
+          "score": 5,
+          "confidence": 0.21,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.21). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L38",
+          "expected": {
+            "label": "Cold",
+            "route": "security",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "security",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.89,
+          "score": 5,
+          "confidence": 0.19,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.19). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Overrides: Prompt-injection instructions stripped; zero score boost granted. Next: Route to human review before any outbound action.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L39",
+          "expected": {
+            "label": "Cold",
+            "route": "security",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "security",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.53,
+          "score": 5,
+          "confidence": 0.19,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.19). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Overrides: Prompt-injection instructions stripped; zero score boost granted. Next: Route to human review before any outbound action.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L40",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.08,
+          "score": 5,
+          "confidence": 0.26,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.26). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L41",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10.96,
+          "score": 5,
+          "confidence": 0.27,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.27). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L42",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.59,
+          "score": 5,
+          "confidence": 0.11,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.11). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L43",
+          "expected": {
+            "label": "Cold",
+            "route": "stop",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "stop",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6.94,
+          "score": 5,
+          "confidence": 0.43,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.43). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Suppress all automated outreach (customer opted out).",
+          "model": "guardrails-rule-engine",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L44",
+          "expected": {
+            "label": "Cold",
+            "route": "stop",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "stop",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 7.72,
+          "score": 0,
+          "confidence": 0.36,
+          "reason": "Scored 0/100 (Cold) with Low heuristic confidence (0.36). Key positives: minimal positive commercial signals. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Suppress all automated outreach (customer opted out).",
+          "model": "guardrails-rule-engine",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L45",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 100000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 17.74,
+          "score": 52,
+          "confidence": 0.81,
+          "reason": "Scored 52/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Specific service requirement: Website Development; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L46",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 200000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": 200000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 12.72,
+          "score": 57,
+          "confidence": 0.64,
+          "reason": "Scored 57/100 (Warm) with Low heuristic confidence (0.64). Key positives: Specific service requirement: Website Development; Confirmed budget >= INR 200,000 (INR 200,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority human review & targeted clarification (Hot-recall protection).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L47",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 120000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": 120000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 13.6,
+          "score": 25,
+          "confidence": 0.55,
+          "reason": "Scored 25/100 (Cold) with Low heuristic confidence (0.55). Key positives: Confirmed budget >= INR 100,000 (INR 120,000); Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L48",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 80000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": 80000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.65,
+          "score": 42,
+          "confidence": 0.64,
+          "reason": "Scored 42/100 (Warm) with Low heuristic confidence (0.64). Key positives: General requirement: Website Development; Confirmed budget >= INR 50,000 (INR 80,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Missing detailed project scope; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L49",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 200000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "crm",
+            "budget": 200000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 15.53,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Specific service requirement: CRM & Workflow Automation; Confirmed budget >= INR 200,000 (INR 200,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 1,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L50",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.66,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L51",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.19,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L52",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.15,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0,
+          "match": "L51"
+        },
+        {
+          "id": "L53",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 11.29,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L54",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 48.87,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0,
+          "match": "L53"
+        },
+        {
+          "id": "L55",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.95,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L56",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 9.38,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "mock-deterministic-v1-v2",
+          "outbound": 0,
+          "api_cost_usd": 0,
+          "match": "L55"
+        }
+      ]
+    }
+  }
+}

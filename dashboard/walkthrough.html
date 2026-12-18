@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8"><title>LeadPilot · Case walkthrough</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f6;color:#102b40;font:20px Arial}header,footer{background:#102b40;color:white;padding:24px 5%;display:flex;align-items:center;justify-content:space-between}b{font-size:27px}em{font-style:normal;color:#6ce5c8}main{width:90%;max-width:1340px;margin:30px auto}button{font:inherit;padding:12px 21px;margin-right:8px;border-radius:9px;border:1px solid #c8d9df;background:white;color:inherit;cursor:pointer}button.active,button:hover{background:#106c68;color:white}button:disabled{opacity:.55}section{margin-top:22px;display:grid;grid-template-columns:40% 60%;background:white;min-height:420px;border-radius:18px;overflow:hidden}article{padding:36px}article:first-child{background:#dceaea}small{font:bold 15px Arial;letter-spacing:2px;color:#106c68;text-transform:uppercase}h1{font-size:36px;margin:19px 0}p{font-size:22px;line-height:1.45;margin:16px 0;white-space:pre-line}footer{background:transparent;color:#496173;padding:18px 0}strong{color:#106c68}#info{font-size:17px}.line{padding:9px 0;border-bottom:1px solid #e3ecec;display:flex;justify-content:space-between;gap:8px}nav{display:flex;flex-wrap:wrap}#next{margin-left:auto} @media(max-width:850px){section{display:block}article{padding:20px}}
+</style>
+<header><b>Lead<em>Pilot</em> &nbsp; / &nbsp; Case walkthrough</b><em>Offline mock · V2 &nbsp; / &nbsp; Simulated delivery</em></header>
+<main><nav id="bar"></nav><section><article><small id="tag">Synthetic enquiries</small><h1 id="name">Sales inbox</h1><p id="msg">Select a case to run it through the local API and follow its saved CRM record.</p><div id="info"></div></article><article id="view"><small>How it works</small><h1>From message to decision</h1><p>Each case starts with a website form or an Instagram message. The application extracts the facts, saves a lead in SQLite and applies six scoring rules.</p><p>Consent and safety checks decide whether the system can act on that score.</p></article></section><footer><span id="hint">Select any case to begin. Each click creates new demo data.</span><button id="next" disabled>Next step →</button></footer></main>
+<script>
+const el=id=>document.getElementById(id), cases=['hot','warm','cold','adversarial'],titles=['Consultation','Quote request','Research','Manipulation'],next=el('next')
+let stage=0,draw
+function add(tag,t){let n=document.createElement(tag);n.textContent=t;el('view').append(n);return n}
+function line(k,v){let n=add('div',k);n.className='line';let s=document.createElement('strong');s.textContent=v??'Unknown';n.append(s)}
+async function api(path,opt){let r=await fetch('/api/'+path,opt);if(!r.ok)throw Error(r.status);return r.json()}
+cases.forEach((k,i)=>{
+let b=document.createElement('button');b.textContent='0'+(i+1)+'   '+titles[i];el('bar').append(b)
+b.onclick=async()=>{
+document.querySelectorAll('nav button').forEach(x=>{x.className=x===b?'active':'';x.disabled=true})
+next.disabled=true
+try{
+let result=await api('demo/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({scenario:k,provider:'mock',prompt_version:'v2'})})
+let a=result.scenarios[k],d=await api('leads/'+a.lead_id),r=a.result||a.initial_ingest,q=r.qualification,s=r.scoring,z=r.routing,ms=d.conversations,outs=ms.filter(x=>x.direction==='outbound')
+el('tag').textContent='Lead #'+a.lead_id+'  /  '+ms[0].channel
+el('name').textContent=d.full_name||'Instagram enquiry'
+el('msg').textContent=ms[0].message_text
+el('info').textContent='SQLite record saved   •   '+d.events.length+' source event'
+stage=0
+draw=()=>{
+el('view').replaceChildren()
+add('small','0'+(stage+1)+' / 04    ·    '+['Qualification','Scoring','Routing','CRM outcome'][stage])
+if(stage===0){add('h1','Extracted facts');line('Service',q.service_requirement);line('Budget',q.budget_amount?q.budget_currency+' '+q.budget_amount.toLocaleString('en-IN'):null);line('Timeline',q.timeline);line('Decision maker',q.decision_maker_status);line('Language',q.language);line('Provider',r.provider_name)}
+if(stage===1){add('h1',s.classification+'   ·   '+s.score+' / 100');for(let [key,v] of Object.entries(s.score_breakdown))line(key.replaceAll('_',' '),v)}
+if(stage===2){add('h1',z.action_type.replaceAll('_',' ').toLowerCase());add('p',z.explanation);line('Heuristic confidence',Math.round(s.confidence*100)+'%');line('Routing priority',z.priority_rank)}
+if(stage===3){add('h1',d.status.replaceAll('_',' '));if(ms.length>2)add('p',ms.filter(x=>x.direction==='inbound').at(-1).message_text);add('p',outs.length?outs.at(-1).message_text.split('Duration:')[0].replace(/\s*-\s*$/,''):z.explanation);line('Outbound messages',outs.length)}
+el('hint').textContent=['Missing facts stay unknown. The mock extractor uses rules.','The six weights add up to 100. Confidence is measured separately.','A review or opt-out can override the commercial route.','The saved action and conversation come from the local CRM.'][stage]
+next.disabled=stage===3
+}
+draw()
+}catch(e){el('hint').textContent='Request failed. Check the API. '+e.message}finally{document.querySelectorAll('nav button').forEach(x=>x.disabled=false)}
+}
+})
+next.onclick=()=>{stage++;draw()}
+</script>

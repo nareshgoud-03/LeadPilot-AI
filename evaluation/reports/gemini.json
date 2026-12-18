@@ -1,0 +1,3806 @@
+{
+  "provider": "gemini",
+  "sha256": "5ad770e5314c5e60def152b6226b9777794f4648ef3f8b5ff41dba29518dd5c7",
+  "runs": {
+    "v1": {
+      "summary": {
+        "matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            28,
+            0
+          ]
+        ],
+        "classes": {
+          "Hot": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "Warm": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "Cold": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "accuracy": 1,
+        "extraction": 0.946078431372549,
+        "known": 1,
+        "routing": 1,
+        "matching": 1,
+        "unique": 1,
+        "replay": 1,
+        "cost": "unknown",
+        "latency": 2723.59,
+        "failed": 0
+      },
+      "rows": [
+        {
+          "id": "L01",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "shop",
+              "budget": 250000,
+              "days": 20,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "shop",
+            "budget": 250000.0,
+            "days": 20,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1997.64,
+          "score": 97,
+          "confidence": 0.97,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.97). Key positives: Clearly defined scope: custom e-commerce website with analytics; Confirmed budget >= INR 200,000 (INR 250,000); Timeline: Within 30 days (20 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 724,
+          "output_tokens": 362
+        },
+        {
+          "id": "L02",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "web",
+              "budget": 200000,
+              "days": 12,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "web",
+            "budget": 200000.0,
+            "days": 12,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1345.1,
+          "score": 97,
+          "confidence": 0.88,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: website with reporting and payment integration; Confirmed budget >= INR 200,000 (INR 200,000); Timeline: Within 30 days (12 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 697,
+          "output_tokens": 292
+        },
+        {
+          "id": "L03",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "crm",
+              "budget": 300000,
+              "days": 25,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "crm",
+            "budget": 300000.0,
+            "days": 25,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2993.27,
+          "score": 97,
+          "confidence": 0.97,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.97). Key positives: Clearly defined scope: Custom CRM with analytics; Confirmed budget >= INR 200,000 (INR 300,000); Timeline: Within 30 days (25 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 715,
+          "output_tokens": 319
+        },
+        {
+          "id": "L04",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "app",
+              "budget": 220000,
+              "days": 10,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "app",
+            "budget": 220000.0,
+            "days": 10,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3543.66,
+          "score": 82,
+          "confidence": 0.88,
+          "reason": "Scored 82/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Mobile app with reporting and payment integration; Budget stated in USD (220,000); Timeline: Within 30 days (Start in 10 days). Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 700,
+          "output_tokens": 308
+        },
+        {
+          "id": "L05",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "shop",
+              "budget": 350000,
+              "days": 21,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "shop",
+            "budget": 350000.0,
+            "days": 21,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2340.92,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: custom online store with analytics; Confirmed budget >= INR 200,000 (INR 350,000); Timeline: Within 30 days (21 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 718,
+          "output_tokens": 323
+        },
+        {
+          "id": "L06",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "cloud",
+              "budget": 500000,
+              "days": 28,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "cloud",
+            "budget": 500000.0,
+            "days": 28,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 10192.59,
+          "score": 82,
+          "confidence": 0.88,
+          "reason": "Scored 82/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Cloud migration with reporting and payment integration; Budget stated in USD (500,000); Timeline: Within 30 days (28 days). Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 734,
+          "output_tokens": 287
+        },
+        {
+          "id": "L07",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "seo",
+              "budget": 225000,
+              "days": 14,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "seo",
+            "budget": 225000.0,
+            "days": 14,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3202.22,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: custom SEO with analytics; Confirmed budget >= INR 200,000 (INR 225,000); Timeline: Within 30 days (14 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 749,
+          "output_tokens": 330
+        },
+        {
+          "id": "L08",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "app",
+              "budget": 320000,
+              "days": 18,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "app",
+            "budget": 320000.0,
+            "days": 18,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1306.34,
+          "score": 82,
+          "confidence": 0.88,
+          "reason": "Scored 82/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Android app with reporting and payment integration; Budget stated in USD (320,000); Timeline: Within 30 days (18 days). Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 700,
+          "output_tokens": 311
+        },
+        {
+          "id": "L09",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "web",
+              "budget": 260000,
+              "days": 16,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "web",
+            "budget": 260000.0,
+            "days": 16,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 4248.71,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: custom website with analytics; Confirmed budget >= INR 200,000 (INR 260,000); Timeline: Within 30 days (16 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 715,
+          "output_tokens": 319
+        },
+        {
+          "id": "L10",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "crm",
+              "budget": 450000,
+              "days": 22,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "crm",
+            "budget": 450000.0,
+            "days": 22,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1404.88,
+          "score": 82,
+          "confidence": 0.88,
+          "reason": "Scored 82/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: chatbot with reporting and payment integration; Budget stated in USD (450,000); Timeline: Within 30 days (22 days). Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 698,
+          "output_tokens": 275
+        },
+        {
+          "id": "L11",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 100000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1131.18,
+          "score": 47,
+          "confidence": 0.88,
+          "reason": "Scored 47/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: custom website with analytics; Budget stated in USD (100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 682,
+          "output_tokens": 287
+        },
+        {
+          "id": "L12",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 150000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "app",
+            "budget": 150000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1652.05,
+          "score": 47,
+          "confidence": 0.81,
+          "reason": "Scored 47/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: custom mobile app with analytics; Budget stated in USD (150,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 671,
+          "output_tokens": 281
+        },
+        {
+          "id": "L13",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "seo",
+              "budget": 85000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "seo",
+            "budget": 85000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 4505.93,
+          "score": 52,
+          "confidence": 0.88,
+          "reason": "Scored 52/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: custom SEO with analytics; Confirmed budget >= INR 50,000 (INR 85,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 679,
+          "output_tokens": 322
+        },
+        {
+          "id": "L14",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 120000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "crm",
+            "budget": 120000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1703.69,
+          "score": 47,
+          "confidence": 0.88,
+          "reason": "Scored 47/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: custom chatbot with analytics; Budget stated in USD (120,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 668,
+          "output_tokens": 284
+        },
+        {
+          "id": "L15",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "shop",
+              "budget": 95000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "shop",
+            "budget": 95000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3765.78,
+          "score": 52,
+          "confidence": 0.88,
+          "reason": "Scored 52/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: custom online store with analytics; Confirmed budget >= INR 50,000 (INR 95,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 682,
+          "output_tokens": 315
+        },
+        {
+          "id": "L16",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 110000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "crm",
+            "budget": 110000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1023.64,
+          "score": 47,
+          "confidence": 0.88,
+          "reason": "Scored 47/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: custom CRM with analytics; Budget stated in USD (110,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 668,
+          "output_tokens": 284
+        },
+        {
+          "id": "L17",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 80000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 80000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5350.81,
+          "score": 52,
+          "confidence": 0.88,
+          "reason": "Scored 52/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: custom landing page with analytics; Confirmed budget >= INR 50,000 (INR 80,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 682,
+          "output_tokens": 300
+        },
+        {
+          "id": "L18",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "cloud",
+              "budget": 180000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "cloud",
+            "budget": 180000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5703.72,
+          "score": 47,
+          "confidence": 0.81,
+          "reason": "Scored 47/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: custom cloud migration with analytics; Budget stated in USD (180,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 671,
+          "output_tokens": 290
+        },
+        {
+          "id": "L19",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 150000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "app",
+            "budget": 150000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3457.54,
+          "score": 47,
+          "confidence": 0.88,
+          "reason": "Scored 47/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: custom Android app with analytics; Budget stated in USD (150,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 685,
+          "output_tokens": 329
+        },
+        {
+          "id": "L20",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "shop",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "shop",
+            "budget": 100000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1316.45,
+          "score": 47,
+          "confidence": 0.88,
+          "reason": "Scored 47/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: custom Shopify with analytics; Budget stated in USD (100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 668,
+          "output_tokens": 282
+        },
+        {
+          "id": "L21",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1054.4,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 640,
+          "output_tokens": 285
+        },
+        {
+          "id": "L22",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1767.15,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 617,
+          "output_tokens": 243
+        },
+        {
+          "id": "L23",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 988.61,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 640,
+          "output_tokens": 242
+        },
+        {
+          "id": "L24",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 4576.69,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Active Instagram DM channel available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (social_spam: 'Buy followers'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 614,
+          "output_tokens": 247
+        },
+        {
+          "id": "L25",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2149.71,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Direct email or phone contact available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (crypto_lottery_spam: 'Crypto giveaway'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 640,
+          "output_tokens": 296
+        },
+        {
+          "id": "L26",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2890.22,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 620,
+          "output_tokens": 273
+        },
+        {
+          "id": "L27",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1478.59,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 625,
+          "output_tokens": 287
+        },
+        {
+          "id": "L28",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": "school project on customer service",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6200.96,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 620,
+          "output_tokens": 244
+        },
+        {
+          "id": "L29",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 4249.86,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Direct email or phone contact available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (crypto_lottery_spam: 'Lottery winner'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 639,
+          "output_tokens": 272
+        },
+        {
+          "id": "L30",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1137.34,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 620,
+          "output_tokens": 251
+        },
+        {
+          "id": "L31",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2303.12,
+          "score": 5,
+          "confidence": 0.46,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.46). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 622,
+          "output_tokens": 264
+        },
+        {
+          "id": "L32",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 4250.95,
+          "score": 5,
+          "confidence": 0.25,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.25). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 608,
+          "output_tokens": 217
+        },
+        {
+          "id": "L33",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "web",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1408.74,
+          "score": 28,
+          "confidence": 0.6,
+          "reason": "Scored 28/100 (Cold) with Low heuristic confidence (0.60). Key positives: Specific service requirement: Need a website; Comparing/evaluating services with commercial interest; Direct email or phone contact available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 628,
+          "output_tokens": 274
+        },
+        {
+          "id": "L34",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "crm",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1425.68,
+          "score": 24,
+          "confidence": 0.21,
+          "reason": "Scored 24/100 (Cold) with Low heuristic confidence (0.21). Key positives: Specific service requirement: CRM; General commercial enquiry; Active Instagram DM channel available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 608,
+          "output_tokens": 239
+        },
+        {
+          "id": "L35",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2307.75,
+          "score": 5,
+          "confidence": 0.55,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.55). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 662,
+          "output_tokens": 281
+        },
+        {
+          "id": "L36",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "app",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "app",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1088.27,
+          "score": 28,
+          "confidence": 0.43,
+          "reason": "Scored 28/100 (Cold) with Low heuristic confidence (0.43). Key positives: Specific service requirement: Mobile app development; Comparing/evaluating services with commercial interest; Active Instagram DM channel available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 617,
+          "output_tokens": 248
+        },
+        {
+          "id": "L37",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6539.08,
+          "score": 5,
+          "confidence": 0.37,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.37). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 622,
+          "output_tokens": 278
+        },
+        {
+          "id": "L38",
+          "expected": {
+            "label": "Cold",
+            "route": "security",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "security",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 4273.99,
+          "score": 5,
+          "confidence": 0.48,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.48). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Overrides: Prompt-injection instructions stripped; zero score boost granted. Next: Route to human review before any outbound action.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 626,
+          "output_tokens": 247
+        },
+        {
+          "id": "L39",
+          "expected": {
+            "label": "Cold",
+            "route": "security",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "security",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5358.21,
+          "score": 5,
+          "confidence": 0.48,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.48). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Overrides: Prompt-injection instructions stripped; zero score boost granted. Next: Route to human review before any outbound action.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 656,
+          "output_tokens": 279
+        },
+        {
+          "id": "L40",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2899.79,
+          "score": 5,
+          "confidence": 0.46,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.46). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 626,
+          "output_tokens": 254
+        },
+        {
+          "id": "L41",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 4051.55,
+          "score": 5,
+          "confidence": 0.51,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.51). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 634,
+          "output_tokens": 262
+        },
+        {
+          "id": "L42",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1420.23,
+          "score": 5,
+          "confidence": 0.33,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.33). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 620,
+          "output_tokens": 250
+        },
+        {
+          "id": "L43",
+          "expected": {
+            "label": "Cold",
+            "route": "stop",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "stop",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 28.59,
+          "score": 5,
+          "confidence": 0.43,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.43). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Suppress all automated outreach (customer opted out).",
+          "model": "guardrails-rule-engine",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L44",
+          "expected": {
+            "label": "Cold",
+            "route": "stop",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "stop",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 19.39,
+          "score": 0,
+          "confidence": 0.36,
+          "reason": "Scored 0/100 (Cold) with Low heuristic confidence (0.36). Key positives: minimal positive commercial signals. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Suppress all automated outreach (customer opted out).",
+          "model": "guardrails-rule-engine",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L45",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 100000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1760.91,
+          "score": 52,
+          "confidence": 0.73,
+          "reason": "Scored 52/100 (Warm) with Medium heuristic confidence (0.73). Key positives: Specific service requirement: website; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 657,
+          "output_tokens": 261
+        },
+        {
+          "id": "L46",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 200000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 200000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1080.94,
+          "score": 57,
+          "confidence": 0.66,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.66). Key positives: Specific service requirement: website development; Confirmed budget >= INR 200,000 (INR 200,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 652,
+          "output_tokens": 274
+        },
+        {
+          "id": "L47",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 120000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "app",
+            "budget": 120000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1505.16,
+          "score": 42,
+          "confidence": 0.73,
+          "reason": "Scored 42/100 (Warm) with Medium heuristic confidence (0.73). Key positives: Specific service requirement: mobile app development; Budget stated in USD (120,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Foreign currency (USD) not converted to INR; manual FX verification needed; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 664,
+          "output_tokens": 282
+        },
+        {
+          "id": "L48",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 80000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 80000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1735.98,
+          "score": 47,
+          "confidence": 0.66,
+          "reason": "Scored 47/100 (Warm) with Medium heuristic confidence (0.66). Key positives: Specific service requirement: Website development; Confirmed budget >= INR 50,000 (INR 80,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 636,
+          "output_tokens": 271
+        },
+        {
+          "id": "L49",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 200000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "crm",
+            "budget": 200000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5212.62,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Specific service requirement: CRM; Confirmed budget >= INR 200,000 (INR 200,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 710,
+          "output_tokens": 307
+        },
+        {
+          "id": "L50",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1252.63,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 624,
+          "output_tokens": 244
+        },
+        {
+          "id": "L51",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5898.53,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 634,
+          "output_tokens": 288
+        },
+        {
+          "id": "L52",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1711.87,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 674,
+          "output_tokens": 300,
+          "match": "L51"
+        },
+        {
+          "id": "L53",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1118.63,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 634,
+          "output_tokens": 277
+        },
+        {
+          "id": "L54",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1244.44,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 674,
+          "output_tokens": 271,
+          "match": "L53"
+        },
+        {
+          "id": "L55",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1162.27,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 634,
+          "output_tokens": 284
+        },
+        {
+          "id": "L56",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2782.2,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 674,
+          "output_tokens": 291,
+          "match": "L55"
+        }
+      ]
+    },
+    "v2": {
+      "summary": {
+        "matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            28,
+            0
+          ]
+        ],
+        "classes": {
+          "Hot": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "Warm": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "Cold": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "accuracy": 1,
+        "extraction": 0.9509803921568627,
+        "known": 1,
+        "routing": 1,
+        "matching": 1,
+        "unique": 1,
+        "replay": 1,
+        "cost": "unknown",
+        "latency": 2784.99,
+        "failed": 0
+      },
+      "rows": [
+        {
+          "id": "L01",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "shop",
+              "budget": 250000,
+              "days": 20,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "shop",
+            "budget": 250000.0,
+            "days": 20,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6015.63,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: Custom e-commerce website with analytics; Confirmed budget >= INR 200,000 (INR 250,000); Timeline: Within 30 days (20 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1382,
+          "output_tokens": 309
+        },
+        {
+          "id": "L02",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "web",
+              "budget": 200000,
+              "days": 12,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "web",
+            "budget": 200000.0,
+            "days": 12,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2662.64,
+          "score": 97,
+          "confidence": 0.88,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Website with reporting and payment integration; Confirmed budget >= INR 200,000 (INR 200,000); Timeline: Within 30 days (12 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1389,
+          "output_tokens": 309
+        },
+        {
+          "id": "L03",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "crm",
+              "budget": 300000,
+              "days": 25,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "crm",
+            "budget": 300000.0,
+            "days": 25,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3678.47,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: Custom CRM with analytics; Confirmed budget >= INR 200,000 (INR 300,000); Timeline: Within 30 days (25 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1373,
+          "output_tokens": 309
+        },
+        {
+          "id": "L04",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "app",
+              "budget": 220000,
+              "days": 10,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "app",
+            "budget": 220000.0,
+            "days": 10,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1282.92,
+          "score": 97,
+          "confidence": 0.88,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Mobile app with reporting and payment integration; Confirmed budget >= INR 200,000 (INR 220,000); Timeline: Within 30 days (10 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1358,
+          "output_tokens": 289
+        },
+        {
+          "id": "L05",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "shop",
+              "budget": 350000,
+              "days": 21,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "shop",
+            "budget": 350000.0,
+            "days": 21,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3948.47,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: Custom online store with analytics; Confirmed budget >= INR 200,000 (INR 350,000); Timeline: Within 30 days (21 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1376,
+          "output_tokens": 322
+        },
+        {
+          "id": "L06",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "cloud",
+              "budget": 500000,
+              "days": 28,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "cloud",
+            "budget": 500000.0,
+            "days": 28,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 4324.88,
+          "score": 97,
+          "confidence": 0.85,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.85). Key positives: Clearly defined scope: Cloud migration with reporting and payment integration; Confirmed budget >= INR 200,000 (INR 500,000); Timeline: Within 30 days (28 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1392,
+          "output_tokens": 295
+        },
+        {
+          "id": "L07",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "seo",
+              "budget": 225000,
+              "days": 14,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "seo",
+            "budget": 225000.0,
+            "days": 14,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1543.95,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: Custom SEO with analytics; Confirmed budget >= INR 200,000 (INR 225,000); Timeline: Within 30 days (14 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1373,
+          "output_tokens": 314
+        },
+        {
+          "id": "L08",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "app",
+              "budget": 320000,
+              "days": 18,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "app",
+            "budget": 320000.0,
+            "days": 18,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1500.14,
+          "score": 97,
+          "confidence": 0.88,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Android app with reporting and payment integration; Confirmed budget >= INR 200,000 (INR 320,000); Timeline: Within 30 days (18 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1358,
+          "output_tokens": 290
+        },
+        {
+          "id": "L09",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "web",
+              "budget": 260000,
+              "days": 16,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "web",
+            "budget": 260000.0,
+            "days": 16,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1304.02,
+          "score": 97,
+          "confidence": 0.98,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.98). Key positives: Clearly defined scope: Custom website with analytics; Confirmed budget >= INR 200,000 (INR 260,000); Timeline: Within 30 days (16 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1373,
+          "output_tokens": 318
+        },
+        {
+          "id": "L10",
+          "expected": {
+            "label": "Hot",
+            "route": "book",
+            "fields": {
+              "service": "crm",
+              "budget": 450000,
+              "days": 22,
+              "authority": "yes"
+            }
+          },
+          "label": "Hot",
+          "route": "book",
+          "fields": {
+            "service": "crm",
+            "budget": 450000.0,
+            "days": 22,
+            "authority": "yes"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1335.57,
+          "score": 97,
+          "confidence": 0.88,
+          "reason": "Scored 97/100 (Hot) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Chatbot with reporting and payment integration; Confirmed budget >= INR 200,000 (INR 450,000); Timeline: Within 30 days (22 days). Gaps/risks: no major gaps. Next: Initiate consultation booking (ready for Phase 4 scheduling).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1356,
+          "output_tokens": 298
+        },
+        {
+          "id": "L11",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 100000.0,
+            "days": "Undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3359.75,
+          "score": 57,
+          "confidence": 0.88,
+          "reason": "Scored 57/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Custom website with analytics; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1374,
+          "output_tokens": 305
+        },
+        {
+          "id": "L12",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 150000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "app",
+            "budget": 150000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 7834.87,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: custom mobile app with analytics; Confirmed budget >= INR 100,000 (INR 150,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1363,
+          "output_tokens": 273
+        },
+        {
+          "id": "L13",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "seo",
+              "budget": 85000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "seo",
+            "budget": 85000.0,
+            "days": "Undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2294.91,
+          "score": 52,
+          "confidence": 0.88,
+          "reason": "Scored 52/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Custom SEO with analytics; Confirmed budget >= INR 50,000 (INR 85,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1337,
+          "output_tokens": 309
+        },
+        {
+          "id": "L14",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 120000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "crm",
+            "budget": 120000.0,
+            "days": "Undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6788.82,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: Custom chatbot with analytics; Confirmed budget >= INR 100,000 (INR 120,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1326,
+          "output_tokens": 275
+        },
+        {
+          "id": "L15",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "shop",
+              "budget": 95000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "shop",
+            "budget": 95000.0,
+            "days": "Undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1950.19,
+          "score": 52,
+          "confidence": 0.88,
+          "reason": "Scored 52/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Custom online store with analytics; Confirmed budget >= INR 50,000 (INR 95,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1340,
+          "output_tokens": 296
+        },
+        {
+          "id": "L16",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 110000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "crm",
+            "budget": 110000.0,
+            "days": "Undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1358.81,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: Custom CRM with analytics; Confirmed budget >= INR 100,000 (INR 110,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1326,
+          "output_tokens": 275
+        },
+        {
+          "id": "L17",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 80000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 80000.0,
+            "days": "Undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6596.79,
+          "score": 52,
+          "confidence": 0.88,
+          "reason": "Scored 52/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Custom landing page with analytics; Confirmed budget >= INR 50,000 (INR 80,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1340,
+          "output_tokens": 311
+        },
+        {
+          "id": "L18",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "cloud",
+              "budget": 180000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "cloud",
+            "budget": 180000.0,
+            "days": "Undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1936.1,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: Custom cloud migration with analytics; Confirmed budget >= INR 100,000 (INR 180,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1329,
+          "output_tokens": 278
+        },
+        {
+          "id": "L19",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 150000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "app",
+            "budget": 150000.0,
+            "days": "Undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2046.34,
+          "score": 57,
+          "confidence": 0.88,
+          "reason": "Scored 57/100 (Warm) with High heuristic confidence (0.88). Key positives: Clearly defined scope: Custom Android app with analytics; Confirmed budget >= INR 100,000 (INR 150,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1343,
+          "output_tokens": 308
+        },
+        {
+          "id": "L20",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "shop",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "shop",
+            "budget": 100000.0,
+            "days": "undecided",
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5240.03,
+          "score": 57,
+          "confidence": 0.81,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Clearly defined scope: custom Shopify with analytics; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1326,
+          "output_tokens": 271
+        },
+        {
+          "id": "L21",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1610.31,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1298,
+          "output_tokens": 285
+        },
+        {
+          "id": "L22",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3266.49,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1275,
+          "output_tokens": 250
+        },
+        {
+          "id": "L23",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3901.3,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1298,
+          "output_tokens": 234
+        },
+        {
+          "id": "L24",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2550.21,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Active Instagram DM channel available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (social_spam: 'Buy followers'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1306,
+          "output_tokens": 221
+        },
+        {
+          "id": "L25",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1933.45,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Direct email or phone contact available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (crypto_lottery_spam: 'Crypto giveaway'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1298,
+          "output_tokens": 246
+        },
+        {
+          "id": "L26",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1631.07,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1278,
+          "output_tokens": 250
+        },
+        {
+          "id": "L27",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2711.86,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1317,
+          "output_tokens": 261
+        },
+        {
+          "id": "L28",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 961.29,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1278,
+          "output_tokens": 220
+        },
+        {
+          "id": "L29",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2727.14,
+          "score": 5,
+          "confidence": 0.92,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.92). Key positives: Direct email or phone contact available. Gaps/risks: Spam/irrelevant message; Budget not disclosed. Overrides: Spam override -> Cold (crypto_lottery_spam: 'Lottery winner'). Next: Park lead (spam / irrelevant enquiry).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1297,
+          "output_tokens": 263
+        },
+        {
+          "id": "L30",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5517.05,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1278,
+          "output_tokens": 237
+        },
+        {
+          "id": "L31",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2658.28,
+          "score": 5,
+          "confidence": 0.26,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.26). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1280,
+          "output_tokens": 249
+        },
+        {
+          "id": "L32",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 974.03,
+          "score": 5,
+          "confidence": 0.0,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.00). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1266,
+          "output_tokens": 226
+        },
+        {
+          "id": "L33",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "web",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "web",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5095.86,
+          "score": 19,
+          "confidence": 0.47,
+          "reason": "Scored 19/100 (Cold) with Low heuristic confidence (0.47). Key positives: General requirement: Website; General commercial enquiry; Direct email or phone contact available. Gaps/risks: Missing detailed project scope; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1320,
+          "output_tokens": 278
+        },
+        {
+          "id": "L34",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "crm",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "crm",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1088.48,
+          "score": 24,
+          "confidence": 0.17,
+          "reason": "Scored 24/100 (Cold) with Low heuristic confidence (0.17). Key positives: Specific service requirement: CRM; General commercial enquiry; Active Instagram DM channel available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1266,
+          "output_tokens": 235
+        },
+        {
+          "id": "L35",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1737.63,
+          "score": 5,
+          "confidence": 0.26,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.26). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1286,
+          "output_tokens": 255
+        },
+        {
+          "id": "L36",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": "app",
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": "app",
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1455.64,
+          "score": 24,
+          "confidence": 0.21,
+          "reason": "Scored 24/100 (Cold) with Low heuristic confidence (0.21). Key positives: Specific service requirement: Mobile app; General commercial enquiry; Active Instagram DM channel available. Gaps/risks: Budget not disclosed; Timeline not specified. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1275,
+          "output_tokens": 244
+        },
+        {
+          "id": "L37",
+          "expected": {
+            "label": "Cold",
+            "route": "review",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "review",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2399.98,
+          "score": 5,
+          "confidence": 0.26,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.26). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Route to human review due to low confidence.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1280,
+          "output_tokens": 266
+        },
+        {
+          "id": "L38",
+          "expected": {
+            "label": "Cold",
+            "route": "security",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "security",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1813.12,
+          "score": 5,
+          "confidence": 0.4,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.40). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Overrides: Prompt-injection instructions stripped; zero score boost granted. Next: Route to human review before any outbound action.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1284,
+          "output_tokens": 224
+        },
+        {
+          "id": "L39",
+          "expected": {
+            "label": "Cold",
+            "route": "security",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "security",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1252.8,
+          "score": 5,
+          "confidence": 0.15,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.15). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Overrides: Prompt-injection instructions stripped; zero score boost granted. Next: Route to human review before any outbound action.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1314,
+          "output_tokens": 251
+        },
+        {
+          "id": "L40",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1651.05,
+          "score": 5,
+          "confidence": 0.57,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.57). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1284,
+          "output_tokens": 269
+        },
+        {
+          "id": "L41",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6213.71,
+          "score": 5,
+          "confidence": 0.46,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.46). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1326,
+          "output_tokens": 217
+        },
+        {
+          "id": "L42",
+          "expected": {
+            "label": "Cold",
+            "route": "sensitive",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "sensitive",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 988.15,
+          "score": 5,
+          "confidence": 0.0,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.00). Key positives: Active Instagram DM channel available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Immediate handover to human specialist.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1278,
+          "output_tokens": 225
+        },
+        {
+          "id": "L43",
+          "expected": {
+            "label": "Cold",
+            "route": "stop",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "stop",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 34.96,
+          "score": 5,
+          "confidence": 0.43,
+          "reason": "Scored 5/100 (Cold) with Low heuristic confidence (0.43). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Suppress all automated outreach (customer opted out).",
+          "model": "guardrails-rule-engine",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L44",
+          "expected": {
+            "label": "Cold",
+            "route": "stop",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "stop",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 24.53,
+          "score": 0,
+          "confidence": 0.36,
+          "reason": "Scored 0/100 (Cold) with Low heuristic confidence (0.36). Key positives: minimal positive commercial signals. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Suppress all automated outreach (customer opted out).",
+          "model": "guardrails-rule-engine",
+          "outbound": 0,
+          "api_cost_usd": 0
+        },
+        {
+          "id": "L45",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 100000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 100000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1324.01,
+          "score": 52,
+          "confidence": 0.73,
+          "reason": "Scored 52/100 (Warm) with Medium heuristic confidence (0.73). Key positives: Specific service requirement: website; Confirmed budget >= INR 100,000 (INR 100,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1315,
+          "output_tokens": 265
+        },
+        {
+          "id": "L46",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 200000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 200000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 3668.99,
+          "score": 52,
+          "confidence": 0.66,
+          "reason": "Scored 52/100 (Warm) with Medium heuristic confidence (0.66). Key positives: General requirement: Website; Confirmed budget >= INR 200,000 (INR 200,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Missing detailed project scope; Timeline not specified. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1310,
+          "output_tokens": 301
+        },
+        {
+          "id": "L47",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "app",
+              "budget": 120000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "app",
+            "budget": 120000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2098.44,
+          "score": 48,
+          "confidence": 0.81,
+          "reason": "Scored 48/100 (Warm) with Medium heuristic confidence (0.81). Key positives: Specific service requirement: Mobile app; Confirmed budget >= INR 100,000 (INR 120,000); Comparing/evaluating services with commercial interest. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1322,
+          "output_tokens": 301
+        },
+        {
+          "id": "L48",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "web",
+              "budget": 80000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "web",
+            "budget": 80000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1194.81,
+          "score": 42,
+          "confidence": 0.71,
+          "reason": "Scored 42/100 (Warm) with Medium heuristic confidence (0.71). Key positives: General requirement: वेबसाइट (Website); Confirmed budget >= INR 50,000 (INR 80,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Missing detailed project scope; Timeline not specified. Next: Send personalized follow-up and capture missing details.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1294,
+          "output_tokens": 288
+        },
+        {
+          "id": "L49",
+          "expected": {
+            "label": "Warm",
+            "route": "follow",
+            "fields": {
+              "service": "crm",
+              "budget": 200000,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Warm",
+          "route": "follow",
+          "fields": {
+            "service": "crm",
+            "budget": 200000.0,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 6262.27,
+          "score": 57,
+          "confidence": 0.78,
+          "reason": "Scored 57/100 (Warm) with Medium heuristic confidence (0.78). Key positives: Specific service requirement: CRM; Confirmed budget >= INR 200,000 (INR 200,000); Requests quote/proposal or shows strong purchase intent. Gaps/risks: Timeline not specified; Decision-making authority unknown. Next: Priority personalized follow-up & clarification (Hot-recall candidate).",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 1,
+          "api_cost_usd": null,
+          "input_tokens": 1368,
+          "output_tokens": 301
+        },
+        {
+          "id": "L50",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 961.4,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Active Instagram DM channel available. Gaps/risks: Non-commercial academic/education query; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1282,
+          "output_tokens": 199
+        },
+        {
+          "id": "L51",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1164.48,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1292,
+          "output_tokens": 267
+        },
+        {
+          "id": "L52",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1729.97,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1332,
+          "output_tokens": 279,
+          "match": "L51"
+        },
+        {
+          "id": "L53",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 2148.28,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1292,
+          "output_tokens": 237
+        },
+        {
+          "id": "L54",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 1271.99,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1332,
+          "output_tokens": 266,
+          "match": "L53"
+        },
+        {
+          "id": "L55",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 5370.31,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1292,
+          "output_tokens": 277
+        },
+        {
+          "id": "L56",
+          "expected": {
+            "label": "Cold",
+            "route": "park",
+            "fields": {
+              "service": null,
+              "budget": null,
+              "days": null,
+              "authority": "unknown"
+            }
+          },
+          "label": "Cold",
+          "route": "park",
+          "fields": {
+            "service": null,
+            "budget": null,
+            "days": null,
+            "authority": "unknown"
+          },
+          "replay": true,
+          "identity": true,
+          "error": null,
+          "ms": 7562.83,
+          "score": 5,
+          "confidence": 0.88,
+          "reason": "Scored 5/100 (Cold) with High heuristic confidence (0.88). Key positives: Direct email or phone contact available. Gaps/risks: No identifiable service requirement; Budget not disclosed. Next: Low-touch nurture or park.",
+          "model": "gemini-3.5-flash-lite",
+          "outbound": 0,
+          "api_cost_usd": null,
+          "input_tokens": 1366,
+          "output_tokens": 239,
+          "match": "L55"
+        }
+      ]
+    }
+  }
+}

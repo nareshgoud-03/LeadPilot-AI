@@ -1,0 +1,26 @@
+# Core Backend & Validation
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Database
+sqlalchemy>=2.0.35,<3.0.0
+
+# LLM Provider (Google Gemini SDK)
+google-genai>=1.0.0,<2.0.0
+
+# Dashboard & Visualization
+streamlit>=1.40.0,<2.0.0
+plotly>=5.24.0,<7.0.0
+
+# Evaluation & Data Processing
+pandas>=2.2.3,<3.0.0
+scikit-learn>=1.5.2,<2.0.0
+
+# HTTP Client & Testing
+requests>=2.32.3,<3.0.0
+httpx>=0.27.2,<1.0.0
+pytest>=8.3.3,<10.0.0
+tzdata>=2024.1

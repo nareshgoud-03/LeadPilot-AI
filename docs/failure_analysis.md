@@ -1,0 +1,11 @@
+# Failure analysis | Offline evaluation
+
+**L47 was the only classification miss.** The buyer wrote “Pls qoute for moblie app. 120k budget.” Both spelling errors matter. The extractor missed the service and the intent rule missed the quotation request. The budget alone did not establish a Warm opportunity. V2 sent the Cold result to review at 0.55 confidence. A future change should test spelling normalization on unseen phrases, with an explicit check for false matches. This miss remains in the results.
+
+**Seven more Warm leads went to review.** L12, L14, L16, L18, L20, L46 and L48 had sufficient points but only 0.64 confidence against a 0.65 cutoff. These Instagram enquiries lacked direct contact fields despite having a reply channel. Confidence rewards direct contact information and evidence density. The scoring rules already recognize a DM as reachable. Validate channel availability independently before giving it more weight in confidence. Lowering the threshold on these examples could let genuinely ambiguous cases through.
+
+**Changes during development.** The initial clarification path could leave L33, L34 and L36 waiting without review. A low-confidence enquiry now creates a ticket even when the lead remains in qualification. A separate demo check exposed unnecessary follow-up to an explicitly non-commercial visitor. The clarification step now suppresses that outreach. Exact day counts take precedence over generic urgency. A 20-day deadline no longer becomes two weeks.
+
+**Why the comparison differs.** Both offline versions use the same parser. V2 supplies more evidence keys, which affects confidence. V1 had 15 routing disagreements, V2 had eight. Direct penalties previously applied to V1 confidence and Telugu deadlines were removed. The change in routing reflects rule configuration. The mock does not read instructions as an LLM would.
+
+**Limits.** There were only ten clearly Hot cases, with repeated sentence structures. All ten were found. The dataset was also used to debug the workflow. These measurements are regression results and do not estimate conversion or accuracy on unseen traffic. The next evaluation should include blinded labels, harder borderline Hot leads, natural multilingual paraphrases and a live paired model run.
